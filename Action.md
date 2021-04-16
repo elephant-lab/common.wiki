@@ -1,0 +1,1 @@
+An event characterized by the emergence of a key in the agent output. Action is taken by the agent for probing or reaching aims in the context of events that took place before the action.
