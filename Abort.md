@@ -1,0 +1,1 @@
+Immediate termination of a program by an external signal, in contrast to exit caused by the normal execution of the program instructions. 
