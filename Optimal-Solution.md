@@ -1,0 +1,1 @@
+An optimal solution to a problem is the solution that achieves a goal. For instance, one could search for a path from point A to point B in a street network, and also would like this path to be, for instance, the shortest path in time or distance. Now, when a solution to the problem is the best in achieving the secondary goal, we say it is optimal to this goal.
